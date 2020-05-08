@@ -11,7 +11,7 @@ Chaque répertoire est composé d'une liste de 33 sous-répertoires, pour les 33
 	 (...)	     
 [DIR]	2020-05-08_07/	2020-05-08 07:03	-   
 ## répertoires par heure
-Les répertoires correspondant à chaque heure sont composés de fichiers .xml au format DATEX.  
+Les répertoires correspondant à chaque heure sont composés de fichiers .XML au format DATEX.  
 Exemple de répertoire :  
 `https://diffusion-numerique.info-routiere.gouv.fr/tipitrafic/TraficLyon/2020-05-07_15/`  
  (développement abrégé) :   
@@ -25,6 +25,9 @@ Exemple de répertoire :
 [   ]	TraficLyon_DataTR_20200507_155401.xml	2020-05-07 15:54	386K	      
 
 Nous ne documenterons que les répertoires enregistés toutes les 6mn (DataTR)
+## Fichier .XML par période de 6mn
+Pour chaque période de 6 mn le fichier XML comporte, pour chaque station, la valeur du débit et de la vitesse.  
+Parfois les formats, les dates par exemple, peuvent être différents d'une DIR à l'autre. Les programmes doivent donc être testés et adaptés pour chaque DIR.
 
 
 
