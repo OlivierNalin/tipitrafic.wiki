@@ -10,10 +10,11 @@ Chaque répertoire est composé d'une liste de 33 sous-répertoires, pour les 33
 [DIR]	2020-05-07_01/	2020-05-07 01:57	-	     
 	 (...)	     
 [DIR]	2020-05-08_07/	2020-05-08 07:03	-   
-## répertoire par heure
-Par exemple, le répertoire :  
+## répertoires par heure
+Les répertoires correspondant à chaque heure sont composés de fichiers .xml au format DATEX.  
+Exemple de répertoire :  
 `https://diffusion-numerique.info-routiere.gouv.fr/tipitrafic/TraficLyon/2020-05-07_15/`  
-est composé de fichiers .xml au format DATEX. Exemple de répertoire (abrégé) :   
+ (développement abrégé) :   
 [ ]	TraficLyon_DataTRT_20200507_150001.xml	2020-05-07 15:00	161K	        
 [   ]	TraficLyon_DataTRT_20200507_150301.xml	2020-05-07 15:03	161K	       
 [   ]	TraficLyon_DataTRT_20200507_150601.xml	2020-05-07 15:06	161K	     
