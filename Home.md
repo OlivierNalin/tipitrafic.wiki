@@ -1,6 +1,6 @@
-# Utilisation est archivage des données de trafic du réseau routier national
+# Utilisation et archivage des données de trafic du réseau routier national
 Le site institutionnel de diffusion des données est le suivant :  
 `http://diffusion-numerique.info-routiere.gouv.fr/toutes-les-dir-a10.html`  
 Il a été mis en place en 2009 et partiellement mis à jour en 2013.  
 Pour accéder aux données, il faut envoyer un message à une adresse mail indiquée sur le site.
-Il peut être utile de relancer ou de doubler par un appel téléphonique.
+Il peut être utile de relancer le destinataire ou de doubler par un appel téléphonique à la DIT, car il ne semble pas que cette activité sois très sollicitée.
