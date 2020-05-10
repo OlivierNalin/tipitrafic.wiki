@@ -26,8 +26,8 @@ Exemple de répertoire :
 
 Nous ne documenterons que les répertoires enregistés toutes les 6mn (DataTR)
 ## Fichier .XML par période de 6mn
-Pour chaque période de 6 mn le fichier XML comporte, pour chaque station, la valeur du débit et de la vitesse.  
-Parfois les formats, les dates par exemple, peuvent être différents d'une DIR à l'autre. Les programmes doivent donc être testés et adaptés pour chaque DIR.
+Pour chaque période de 6 mn, le fichier XML comporte, pour chaque station, la valeur du débit et de la vitesse.  
+Parfois les formats, les dates par exemple, peuvent être différents d'une DIR à l'autre. Les programmes doivent donc être testés et adaptés, spécifiquement pour chaque DIR.
 
 
 
