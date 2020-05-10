@@ -1,6 +1,6 @@
-On prendra l'exemple du traitement des données de la DIR CE.    
+On prendra l'exemple du traitement des données de la DIR CE à Lyon.    
 Le programme `tipiLy2bq.py` fait des requêtes sur le site diffusion-numerique.info-routiere.gouv.fr. Pour cela, il lit le nom d'utilisateur et le mot de passe, dans le fichier : `tipCredentialstpC`.  
-Le programme`tipiLy2bq.py` est lancé automatiquement, toutes les 15 minutes, mais il pourrait aussi bien être lancé une fois par jour. 
+Le programme`tipiLy2bq.py` est lancé automatiquement, 4 fois par jour, il pourrait aussi bien être lancé une fois par jour mais cela permet de ne pas perdre de donnée en cas d'indisponibilité momentanée des serveurs. 
 Il est possible que les mêmes données soient lues et importées 2 fois, mais le programme inscrit, dans le fichier `last_tsl`, le timestamp de la dernière interrogation et ne réinterroge pas les dates antérieurs par la suite.  
 Dans BigQuery, un dataset dédié appelé tipiLyon.  
 Les données sont importées dans la table impLyon.  
